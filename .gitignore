@@ -1,0 +1,10 @@
+SAVDO
+
+node_modules
+.env
+.env.*
+!.env.example
+frontend/.next
+frontend/node_modules
+backend/node_modules
+backend/prisma/migrations
